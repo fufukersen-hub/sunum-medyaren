@@ -700,16 +700,19 @@ return `<div class="pplan"><div><div class="eb">Daire planı</div><h3>${t.h}</h3
 /* price */
 const F=[['all','Tümü'],['11','1+1'],['21','2+1'],['21t','Teraslı'],['21d','Dubleks']];const P=[[0,'Peşin'],[12,'12 ay'],[24,'24 ay']];
 let f='all',m=24,sel='C8';
-const minP=Math.min(...U.filter(u=>u.p).map(u=>u.p));
-$('#pbig').innerHTML=`<small class="pl">Başlangıç</small>${(minP/1e6).toLocaleString('tr-TR',{minimumFractionDigits:2})} M<small> ₺</small>`;
 const rP=()=>{$('#chips').innerHTML=F.map(([k,n])=>`<button type="button" aria-pressed="${k===f}" data-f="${k}">${n}</button>`).join('');
 $('#plan').innerHTML=P.map(([k,n])=>`<button type="button" aria-pressed="${k===m}" data-m="${k}">${n}</button>`).join('');
 const rows=U.filter(u=>f==='all'||u.t===f||(f==='21d'&&u.t.startsWith('21d'))).sort((a,b)=>(a.p||9e9)-(b.p||9e9));
+const priced=rows.filter(u=>u.p);
+if(!rows.some(u=>u.id===sel)&&priced.length)sel=priced[0].id;
+const minP=priced.length?Math.min(...priced.map(u=>u.p)):0;
+const fn=F.find(x=>x[0]===f)[1];
+$('#pbig').innerHTML=minP?`<small class="pl">${f==='all'?'Başlangıç':fn+' · başlangıç'}</small>${(minP/1e6).toLocaleString('tr-TR',{minimumFractionDigits:2})} M<small> ₺</small>`:'';
 $('#th').innerHTML=`<tr><th>Daire</th><th>Tip</th><th class="n">Net / brüt m²</th><th class="n">B/T</th>${m?`<th class="n">Toplam</th><th class="n">Peşinat</th><th class="n">Aylık taksit</th>`:`<th class="n">Peşin fiyat</th>`}</tr>`;
 $('#tb').innerHTML=rows.map(u=>{const q=plan(u.p,m);return`<tr data-id="${u.id}" class="${u.id===sel?'sel':''}"><td><b>${u.id}</b></td><td>${T[u.t]}</td><td class="n">${u.net} / ${u.brut}</td><td class="n">${u.bt}</td>${!q?`<td class="n" colspan="${m?3:1}">Firmadan teyit</td>`:m?`<td class="n">${tl(q.tot)}</td><td class="n">${tl(q.pe)}</td><td class="n"><b>${tl(q.ta)}</b></td>`:`<td class="n"><b>${tl(q.tot)}</b></td>`}</tr>`}).join('');
 const u=U.find(x=>x.id===sel),q=plan(u.p,m);
 $('#calc').innerHTML=`<div><small>Seçili daire</small><b>${u.id} · ${T[u.t]}</b></div>`+(q?(m?`<div><small>${m} ay vadeli toplam</small><b>${tl(q.tot)}</b></div><div><small>Peşinat (%50)</small><b>${tl(q.pe)}</b></div><div><small>${m} × aylık taksit</small><b style="color:var(--or2)">${tl(q.ta)}</b></div>`:`<div><small>Peşin fiyat</small><b style="color:var(--or2)">${tl(q.tot)}</b></div><div><small>24 ay seçeneğinde aylık</small><b>${tl(plan(u.p,24).ta)}</b></div>`):`<div><small>Fiyat</small><b>Firmadan teyit</b></div>`)};
-$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;rP()}});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;sel='';rP()}});
 $('#plan').addEventListener('click',e=>{const b=e.target.closest('button');if(b){m=+b.dataset.m;rP()}});
 $('#tb').addEventListener('click',e=>{const r=e.target.closest('tr');if(r){sel=r.dataset.id;rP()}});
 rP();
