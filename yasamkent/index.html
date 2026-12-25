@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<base href="/yasamkent/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today Yaşamkent</title>
+<meta name="description" content="Today Yaşamkent · Orhun Mah. Dumlupınar Bulvarı 103/4, Etimesgut. 4 blok, 235 daire; 1+1, 2+1, teraslı ve dubleks seçenekler. HENAKS · RE/MAX Vesta.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Today Yaşamkent">
+<meta property="og:title" content="Today Yaşamkent">
+<meta property="og:description" content="Hayatın bugünü, geleceğin değeri. 4 blok, 235 daire; 1+1, 2+1, teraslı ve dubleks seçenekler. Orhun Mah., Etimesgut.">
+<meta property="og:url" content="https://sunum.medyaren.com/yasamkent/">
+<meta property="og:image" content="https://sunum.medyaren.com/yasamkent/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sunum.medyaren.com/yasamkent/img/og.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a project launch walk-through, warm and confident
+   IDEA the TODAY catalogue turned into a scroll presentation: render-led bands, real plans, live prices
+   PICTURE catalogue renders full-bleed; schematic ring map; real floor plans per type
+   COLOUR catalogue palette: deep navy, warm stone cream, bronze of the clover logo
+   TYPE Montserrat 800 display + Montserrat text
+   LAYOUT full-bleed photo bands; text beside picture; stacks below 760px */
+:root{color-scheme:light;--navy:#1d2b4c;--navy2:#24365d;--line:#33466f;--or:#a2794a;--or2:#d2a873;--cream:#efe9df;--card:#fbf8f3;--ink:#1d2b4c;--mut:#5d6479;--lt:#eef0f5;--lmut:#aeb7cc;--edge:#e0d7c8}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.dark{background:var(--navy);color:var(--lt)}
+.eb{display:flex;align-items:center;gap:12px;color:var(--or);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px}
+.eb::before{content:"";width:34px;height:2px;background:currentColor}
+.dark .eb{color:var(--or2)}
+h2{font-size:clamp(32px,4.6vw,56px);font-weight:800}
+h2 em{font-style:normal;color:var(--or)}
+.dark h2 em{color:var(--or2)}
+.lead{font-size:17px;max-width:62ch;color:var(--mut);margin-top:18px}
+.dark .lead{color:var(--lmut)}
+.nowrap{white-space:nowrap}
+.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px max(3vw,14px);pointer-events:none}
+.top>*{pointer-events:auto}
+.brand{display:flex;align-items:center;background:rgba(251,248,243,.94);border-radius:12px;padding:7px 14px;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.brand img{height:34px;width:auto}
+.pill{background:rgba(29,43,76,.85);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:9px 18px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.pill i{font-style:normal;color:var(--or2);margin-right:8px}
+.cta{background:var(--or);color:#fff;text-decoration:none;border-radius:999px;padding:11px 20px;font-weight:700;font-size:14px;white-space:nowrap}
+.dots{position:fixed;right:max(1.4vw,10px);top:50%;transform:translateY(-50%);z-index:19;display:grid;gap:9px}
+.dots a{width:12px;height:12px;border-radius:50%;border:1.5px solid #9aa6c2;background:rgba(255,255,255,.3);display:block}
+.dots a.on{background:var(--or);border-color:var(--or);transform:scale(1.25)}
+@media(max-width:700px){.pill,.dots{display:none}.brand img{height:28px}}
+/* hero */
+.hero{position:relative;min-height:min(100svh,960px);color:#fff;display:grid;grid-template-rows:1fr auto;overflow:hidden;background:#1d2b4c}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,27,50,.55) 0%,rgba(18,27,50,0) 30%,rgba(18,27,50,0) 45%,rgba(18,27,50,.85) 100%)}
+.hero .ht{position:relative;z-index:1;align-self:end;padding:120px max(5vw,16px) 34px;max-width:1240px;width:100%;margin-inline:auto}
+.hero h1{font-weight:900;font-size:clamp(60px,12.5vw,180px);line-height:.86;letter-spacing:-.04em;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero h1 .o{display:block;color:transparent;-webkit-text-stroke:2px #fff;font-size:.6em;letter-spacing:-.01em}
+.hero .sub{font-size:clamp(20px,2.4vw,30px);font-weight:600;margin-top:20px}
+.hero .sub b{color:var(--or2);font-weight:600}
+.facts{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid rgba(255,255,255,.2);background:rgba(18,27,50,.78);backdrop-filter:blur(6px)}
+.facts div{padding:18px max(2.5vw,16px)}
+.facts small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lmut);font-weight:700;margin-bottom:6px}
+/* story */
+.story{font-size:clamp(28px,4.2vw,52px);font-weight:700;line-height:1.18;letter-spacing:-.02em;max-width:1100px}
+.story span{transition:color .4s}
+.story span.w{color:#bdb7ad}
+.story span.k{color:var(--or)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--edge);border:1px solid var(--edge);border-radius:18px;overflow:hidden;margin-top:56px}
+.nums div{background:var(--card);padding:24px 20px}
+.nums b{display:block;font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1;white-space:nowrap}
+.nums span{color:var(--mut);font-size:14px}
+.wide{margin-top:40px;border-radius:22px;overflow:hidden;aspect-ratio:21/9}
+.wide img{width:100%;height:100%;object-fit:cover}
+/* gallery */
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,820px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(5vw,16px) 18px;margin-top:36px;scrollbar-width:thin}
+.gal figure{margin:0;scroll-snap-align:start;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:#2a3a60}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;background:linear-gradient(0deg,rgba(18,27,50,.88),rgba(18,27,50,0));color:#fff}
+.gal figcaption b{display:block;font-size:20px}
+.gal figcaption span{font-size:14px;color:#d8dcea}
+.galnav{display:flex;gap:8px;justify-content:flex-end}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid #4a5d88;background:transparent;color:#fff;font-size:20px;cursor:pointer}
+/* map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4vw;margin-top:40px}
+.steps{display:grid;gap:16vh;padding-block:4vh 34vh}
+.step{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:26px;transition:border-color .3s,background .3s,opacity .3s;opacity:.45}
+.step.on{border-color:var(--or2);background:rgba(210,168,115,.08);opacity:1}
+@media(max-width:820px){.step{opacity:1}}
+.step small{color:var(--or2);font-weight:700;letter-spacing:.12em}
+.step h3{font-size:24px;margin:8px 0 10px}
+.step ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--lmut)}
+.step li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:6px}
+.step li b{color:#fff;white-space:nowrap}
+.step img{border-radius:12px;margin-top:16px}
+.mapbox{position:sticky;top:90px;height:min(80vh,720px);display:grid;place-items:center}
+.mfit{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.mfit img,.mfit svg{position:absolute;inset:0;width:100%;height:100%}
+.ring{fill:rgba(162,121,74,.18);stroke:#a2794a;stroke-width:4}
+.halo{fill:none;stroke:#fff;stroke-width:8;opacity:.9}
+.pulse{fill:none;stroke:#a2794a;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:pl 1.8s ease-out infinite}
+.link{stroke:#d7262e;stroke-width:6;stroke-dasharray:14 9;stroke-linecap:round;fill:none;filter:drop-shadow(0 0 2px #fff)}
+.roadhl{stroke:#d2a873;stroke-width:18;fill:none;opacity:.55;stroke-linecap:round}
+@keyframes pl{from{transform:scale(1);opacity:.9}to{transform:scale(1.9);opacity:0}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}
+.note{font-size:13px;color:var(--lmut);margin-top:10px}
+@media(max-width:820px){.mapgrid{grid-template-columns:minmax(0,1fr)}.mapbox{order:-1;top:62px;height:52svh;z-index:2;background:var(--navy);padding-block:8px}.steps{gap:24vh;padding-block:4vh 20vh}}
+/* amenities */
+.amen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;gap:16px;margin-top:44px}
+.ph{position:relative;border-radius:20px;overflow:hidden;min-height:240px;background:#ccc}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph div{position:absolute;left:0;right:0;bottom:0;padding:50px 20px 18px;background:linear-gradient(0deg,rgba(18,27,50,.9),rgba(18,27,50,0));color:#fff}
+.ph h3{font-size:21px}
+.ph p{font-size:14px;color:#dfe3ee;margin-top:4px}
+.ph.big{grid-column:span 2;grid-row:span 2;min-height:500px}
+.ph.big h3{font-size:30px}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:16px}
+.am{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--edge);display:flex;gap:16px;align-items:flex-start}
+.am svg{width:40px;height:40px;flex:none}
+.am h3{font-size:18px;margin-bottom:4px}
+.am p{color:var(--mut);font-size:14px}
+@media(max-width:900px){.amen{grid-template-columns:repeat(2,minmax(0,1fr))}.ph.big{min-height:360px}}
+@media(max-width:560px){.amen{grid-template-columns:minmax(0,1fr)}.ph.big{grid-column:auto;grid-row:auto}}
+/* park */
+.park{position:relative;min-height:min(92svh,820px);display:grid;align-items:end;color:#fff;overflow:hidden}
+.park>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.park::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,27,50,.86) 0%,rgba(18,27,50,.55) 45%,rgba(18,27,50,0) 75%)}
+.park .wrap{position:relative;z-index:1;width:100%}
+.park .k{display:flex;gap:clamp(24px,5vw,70px);margin-bottom:24px}
+.park .k b{display:block;font-size:clamp(80px,13vw,180px);font-weight:900;line-height:.85;letter-spacing:-.05em;color:var(--or2)}
+.park .k span{font-weight:700;font-size:18px}
+.park p{max-width:52ch;font-size:17px;color:#e3e7f0;margin-top:18px}
+/* interiors */
+.inl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4vw;align-items:start;margin-top:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 22px}
+.tabs button,.chips button,.plan button,.vars button{font:600 15px Montserrat,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #cdbfa8;background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true],.chips button[aria-pressed=true],.plan button[aria-pressed=true],.vars button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.stage{border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:#d9d1c4}
+.stage img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.thumbs{display:flex;gap:10px;margin-top:12px;overflow-x:auto;padding-bottom:4px}
+.thumbs button{flex:none;width:120px;height:78px;border-radius:12px;overflow:hidden;padding:0;border:2px solid transparent;cursor:pointer;background:none}
+.thumbs button[aria-pressed=true]{border-color:var(--or)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+@media(max-width:820px){.inl{grid-template-columns:minmax(0,1fr)}}
+/* plans */
+.tpanel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:4vw;align-items:start;background:var(--card);border:1px solid var(--edge);border-radius:22px;padding:clamp(22px,3vw,40px)}
+.tpanel h3{font-size:clamp(28px,3.4vw,40px)}
+.tpanel .blk{color:var(--or);font-weight:700;margin-top:8px}
+.rooms{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px}
+.rooms td{padding:8px 0;border-top:1px solid var(--edge)}
+.rooms td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rooms tr.sub td{font-weight:700;color:var(--or);padding-top:14px;border-top:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.rooms tr.tot td{font-weight:800;border-top:2px solid var(--ink)}
+.rooms tr.tot2 td{border-top:1px solid var(--edge)}
+.from{margin-top:20px;font-size:15px;color:var(--mut)}
+.from b{display:block;font-size:clamp(28px,3.4vw,40px);color:var(--ink);font-weight:800;white-space:nowrap}
+.planimg{background:#fff;border-radius:16px;padding:14px;display:grid;place-items:center;min-height:360px}
+.planimg img{max-height:560px;width:auto;object-fit:contain}
+.planimg button{all:unset;cursor:zoom-in;display:block}
+.planimg small{display:block;text-align:center;color:var(--mut);font-size:13px;margin-top:8px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(15,22,40,.92);display:none;place-items:center;padding:16px}
+.lb.on{display:grid}
+.lb img{max-width:100%;max-height:100%;width:auto;height:auto;background:#fff;border-radius:12px;padding:10px}
+.lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;cursor:pointer}
+.vars{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+@media(max-width:820px){.tpanel{grid-template-columns:minmax(0,1fr)}.planimg{order:-1;min-height:0}}
+/* who */
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:44px}
+.wc{background:var(--card);border-radius:20px;padding:28px;border:1px solid var(--edge);display:flex;flex-direction:column}
+.wc .ic{width:52px;height:52px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:22px}
+.wc:nth-child(2) .ic{background:var(--or)}
+.wc h3{font-size:22px;margin-bottom:10px}
+.wc p{color:var(--mut);font-size:15px}
+.wc p.k{color:var(--navy);font-weight:700;border-top:1px solid var(--edge);padding-top:14px;margin-top:auto}
+.wc p+p{margin-top:16px}
+
+/* price */
+.phead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:end}
+.pbig{font-size:clamp(48px,8vw,110px);font-weight:900;letter-spacing:-.04em;line-height:.9;white-space:nowrap}
+.pbig small{font-size:.4em;color:var(--or2)}
+@media(max-width:760px){.phead{grid-template-columns:minmax(0,1fr)}}
+.ctrl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;margin:40px 0 18px}
+.chips,.plan{display:flex;flex-wrap:wrap;gap:8px}
+.dark .chips button,.dark .plan button{border-color:#4a5d88;color:var(--lt)}
+.dark .chips button[aria-pressed=true],.dark .plan button[aria-pressed=true]{background:var(--or);border-color:var(--or)}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:18px}
+.calc div{background:var(--navy2);padding:18px 20px}
+.calc small{display:block;color:var(--lmut);font-size:13px}
+.calc b{font-size:24px;white-space:nowrap}
+.scroll{overflow-x:auto;max-height:560px;overflow-y:auto;border:1px solid var(--line);border-radius:16px}
+table.pt{border-collapse:collapse;width:100%;font-size:15px}
+.pt th{position:sticky;top:0;background:#2b3e68;text-align:left;font-size:13px;font-weight:700;color:var(--lmut);padding:12px 14px;white-space:nowrap}
+.pt td{padding:11px 14px;border-top:1px solid var(--line);white-space:nowrap}
+.pt td.n,.pt th.n{text-align:right;font-variant-numeric:tabular-nums}
+.pt tbody tr{cursor:pointer}
+.pt tbody tr:hover td{background:rgba(255,255,255,.04)}
+.pt tbody tr.sel td{background:rgba(210,168,115,.18)}
+.fine{font-size:13px;color:var(--lmut);margin-top:14px;max-width:80ch}
+@media(max-width:600px){.pt{font-size:13px}.pt td,.pt th{padding:9px 8px}}
+/* timeline */
+.tl{position:relative;margin-top:56px;padding-top:30px}
+.tl .rail{height:12px;border-radius:6px;background:var(--edge);position:relative}
+.tl .fill{position:absolute;inset:0 auto 0 0;border-radius:6px;background:linear-gradient(90deg,var(--navy),#3a5590)}
+.ms{position:absolute;top:0;transform:translateX(-50%)}
+.ms i{display:block;width:20px;height:20px;border-radius:50%;background:var(--card);border:4px solid var(--navy);margin-top:26px}
+.ms.or i{border-color:var(--or)}
+.tlab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.tlab div{border-top:2px solid var(--navy);padding-top:14px}
+.tlab div.or{border-color:var(--or)}
+.tlab b{font-size:22px;display:block}
+.tlab span{color:var(--mut);font-size:15px}
+.yr{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-top:10px;font-weight:600}
+@media(max-width:600px){.tlab{grid-template-columns:minmax(0,1fr)}}
+/* dev */
+.dev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:start}
+.dl{display:grid;margin:8px 0 0}
+.dl div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:16px;padding:15px 0;border-top:1px solid var(--line)}
+.dl dt{color:var(--lmut);font-size:14px}
+.dl dd{margin:0;font-weight:600}
+.dev .wide{aspect-ratio:16/10;margin-top:30px}
+@media(max-width:760px){.dev{grid-template-columns:minmax(0,1fr)}}
+/* contact */
+.contact{position:relative;color:#fff;overflow:hidden;background:var(--navy)}
+.contact>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.contact .wrap{position:relative}
+.contact h2{font-size:clamp(36px,6vw,76px)}
+.contact .eb{color:var(--or2)}
+.cc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:44px}
+.cc>div{background:var(--card);color:var(--ink);border-radius:18px;padding:24px}
+.pdfrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+.pdfbtn{font:700 15px Montserrat,sans-serif;min-height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--or);color:#fff;cursor:pointer}
+.pdfrow span{color:var(--lmut);font-size:14px}
+@media print{.pdfrow{display:none!important}}
+.cc.wp{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:stretch;max-width:1000px}
+.cc.wp .person{grid-row:span 3}
+.cc.wp .person img{flex:none;aspect-ratio:1/1;min-height:0;object-position:center}
+@media(max-width:700px){.cc.wp{grid-template-columns:minmax(0,1fr)}.cc.wp .person{grid-row:auto}.cc.wp .person img{aspect-ratio:1/1;flex:none}}
+.cc>div.person{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.person img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;display:block;background:#0a2a6b}
+.person>div{padding:16px 22px 20px}
+.cc small{display:block;color:var(--or);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px;margin-bottom:10px}
+.cc b{font-size:19px;display:block;overflow-wrap:anywhere}
+.cc p{color:var(--mut);margin-top:6px;font-size:15px}
+.cc .bt{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.cc .bt a,.cc .bt button{font:600 14px Montserrat,sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #d8cdbb;background:#fff;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.cc .bt a.p{background:var(--navy);border-color:var(--navy);color:#fff}
+.foot{background:#16223f;color:var(--lmut);font-size:13px;padding:24px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.hr{display:flex;gap:8px;align-items:center}
+.lang{font:700 14px Montserrat,sans-serif;min-width:48px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(29,43,76,.85);color:#fff;cursor:pointer;backdrop-filter:blur(8px)}
+.pbig small.pl{display:block;font-size:16px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;margin-bottom:10px;color:var(--or2)}
+.swipe{display:none}
+@media(max-width:820px){
+.mapbox{position:relative;top:auto;height:auto;order:-1;background:none;padding:0}
+.steps{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 0 6px;scrollbar-width:none}
+.steps::-webkit-scrollbar{display:none}
+.step{scroll-snap-align:start;padding:20px}
+.step h3{font-size:20px}
+.swipe{display:block;color:var(--or2);font-weight:700;font-size:14px;margin-top:8px}
+.mapgrid{margin-top:28px;gap:0}
+}
+@media(max-width:600px){
+.band{padding-block:56px}
+.hero{min-height:100svh}
+.hero .ht{padding:96px 16px 22px}
+.hero h1{font-size:clamp(54px,17vw,80px)}
+.hero h1 .o{-webkit-text-stroke:1.5px #fff}
+.hero .sub{font-size:19px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero::after{background:linear-gradient(180deg,rgba(18,27,50,.5) 0%,rgba(18,27,50,0) 25%,rgba(18,27,50,.15) 50%,rgba(18,27,50,.9) 100%)}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.facts div{padding:12px 16px;font-size:13px;line-height:1.4}
+.facts small{font-size:11px;margin-bottom:3px}
+.story{font-size:clamp(22px,6.4vw,28px)}
+.nums{margin-top:36px}
+.nums div{padding:18px 16px}
+.nums div:last-child{grid-column:1/-1}
+.wide{aspect-ratio:4/3;margin-top:28px}
+.gal{grid-auto-columns:86vw;margin-top:24px;padding-inline:16px}
+.gal figure{aspect-ratio:4/3}
+.galnav{display:none}
+.tabs,.chips,.plan{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}
+.tabs::-webkit-scrollbar,.chips::-webkit-scrollbar,.plan::-webkit-scrollbar{display:none}
+.tabs button,.chips button,.plan button{flex:none;font-size:14px;padding:0 15px}
+.ctrl{margin-top:28px;gap:10px}
+.tpanel{padding:18px;border-radius:18px}
+.planimg{padding:8px;min-height:0}
+.planimg img{max-height:62svh}
+.park{min-height:auto}
+.park::after{background:linear-gradient(180deg,rgba(18,27,50,.15) 0%,rgba(18,27,50,.55) 40%,rgba(18,27,50,.92) 100%)}
+.park .wrap{padding-top:42vh}
+.dl div{grid-template-columns:minmax(0,1fr);gap:2px;padding:12px 0}
+.calc b{font-size:20px}
+.calc div{padding:14px 16px}
+.pbig{font-size:64px}
+.contact h2{font-size:34px}
+.top{padding:10px 12px}
+.cta{padding:0 16px;height:44px;display:inline-flex;align-items:center;font-size:13px}
+.thumbs button{width:96px;height:64px}
+h2{font-size:clamp(28px,8vw,36px)}
+}
+
+.ponly{display:none}
+@page{size:1280px 800px;margin:0}
+@media print{
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--cream)}
+.top,.dots,.lb,.galnav,.swipe,#tabs,#itabs,.thumbs,.ctrl,.calc,.bt,.tpanel,#ic-mekan .stage,.foot{display:none!important}
+.ponly{display:block}
+section{break-before:page}
+section#giris{break-before:auto}
+.hero{min-height:800px;height:800px}
+.band{padding-block:48px}
+.story span.w{color:inherit!important}
+.gal{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;overflow:visible;padding:0 max(5vw,16px)}
+.gal figure{aspect-ratio:4/3}
+.mapgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+.mapbox{position:static!important;height:auto!important;order:0!important}
+.steps{display:grid!important;grid-auto-flow:row!important;gap:10px!important;padding:0!important;overflow:visible!important}
+.step{opacity:1!important;padding:14px!important;break-inside:avoid}
+.step img{display:none}
+.park{min-height:800px}
+.scroll,#fiyat .fine{display:none!important}
+.gal figure{aspect-ratio:16/10!important}
+.gal figcaption{padding:24px 14px 10px}
+#mimari.band{padding-block:36px}
+#konum .lead{display:none}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.step h3{font-size:18px;margin:4px 0 6px}
+.step p{font-size:13px}
+.step li{font-size:13px}
+.mapgrid{margin-top:16px!important;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important}
+#konum .note{display:none}
+#konum.band{padding-block:28px}
+#konum h2{font-size:40px}
+#daire>.wrap:first-child{display:none}
+#daire.band{padding:0}
+#daire .pplan:first-child{break-before:auto}
+.amen{margin-top:20px}
+.ph{min-height:170px!important}
+.ph.big{min-height:356px!important}
+.mini{margin-top:12px}
+.pint{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.pplan .imgs{grid-template-columns:repeat(auto-fit,minmax(0,1fr));align-items:center}
+.pplan .imgs img{max-height:580px;max-width:100%}
+.pplan{padding-block:36px}
+.wide{margin-top:20px;aspect-ratio:24/9}
+.nums{margin-top:24px}
+#proje .story{font-size:36px}
+
+#iletisim.band{padding-block:28px}
+#iletisim h2{font-size:44px}
+#iletisim{min-height:800px}
+#iletisim .cc>div:not(.person){display:flex;flex-direction:column;justify-content:center}
+#iletisim .cc b{font-size:26px!important}
+#iletisim .person b{font-size:24px!important}
+.cc.wp .person img{min-height:0}
+.cc{margin-top:22px}
+.pt th{position:static}
+.pt tbody tr{break-inside:avoid}
+.pplan{break-before:page;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:40px;align-items:start;padding:48px max(5vw,16px)}
+.pplan h3{font-size:36px}
+.pplan .imgs{display:grid;gap:14px}
+.pplan .imgs img{background:#fff;border-radius:14px;padding:10px;max-height:600px;width:auto;margin:auto}
+.pint{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.pint img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.story span,.stage img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#giris" aria-label="Today Yaşamkent"><img src="img/logo.png" alt="Today Yaşamkent"></a>
+  <div class="pill" id="pill"><i>01</i>Giriş</div>
+  <div class="hr"><button type="button" class="lang" id="lang">EN</button><a class="cta" href="#iletisim">Bilgi al</a></div>
+</header>
+<nav class="dots" id="dots" aria-label="Bölümler"></nav>
+
+<section class="hero" id="giris" data-n="Giriş">
+  <img src="img/hero.jpg" alt="Today Yaşamkent blokları gün batımında">
+  <div class="ht">
+    <h1>TODAY<span class="o">YAŞAMKENT</span></h1>
+    <p class="sub">Hayatın bugünü, <b>geleceğin değeri.</b></p>
+  </div>
+  <div class="facts">
+    <div><small>Konum</small>Orhun Mah. Dumlupınar Bulvarı 103/4 · Etimesgut</div>
+    <div><small>Daireler</small>1+0 · 1+1 · 2+1 · teraslı · dubleks</div>
+    <div><small>Proje</small>4 blok · 235 daire · 6 ticari ünite</div>
+    <div><small>Teslim</small>2028 ilk çeyrek (planlanan)</div>
+  </div>
+</section>
+
+<section class="band" id="proje" data-n="Proje">
+  <div class="wrap">
+    <div class="eb">Yaşam, Yaşamkent'te yeniden yorumlanıyor</div>
+    <p class="story" id="story" data-src="Today Yaşamkent, Yeni Yaşamkent'in gelişen dokusunda, Etimesgut Orhun Mahallesi'nde, Dumlupınar Bulvarı *103/4* adresinde yükseliyor. *4* blok, *235* daire ve sosyal alanlarıyla yalnızca bir konut projesi değil; Çankaya Üniversitesi'ne *3* dakika mesafede, yaşamın farklı ihtiyaçlarına cevap veren bir bütün."></p>
+    <div class="nums">
+      <div><b>4</b><span>blok, zemin + 10 kat</span></div>
+      <div><b>235</b><span>daire</span></div>
+      <div><b>6</b><span>ticari ünite</span></div>
+      <div><b>15.930 m²</b><span>inşaat alanı</span></div>
+      <div><b>500</b><span>yetişkin ağaç, 30 tür</span></div>
+    </div>
+    <div class="wide"><img src="img/ext-pano.jpg" alt="Bloklar ve Ankara silueti" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="band dark" id="mimari" data-n="Mimari" style="padding-inline:0">
+  <div class="wrap" style="padding-inline:max(5vw,16px)">
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap">
+      <div><div class="eb">Mimari</div><h2>Her detayında <em>yeni bir yaşam anlayışı.</em></h2></div>
+      <div class="galnav"><button type="button" id="gp" aria-label="Önceki görsel">←</button><button type="button" id="gn" aria-label="Sonraki görsel">→</button></div>
+    </div>
+  </div>
+  <div class="gal" id="gal"></div>
+</section>
+
+<section class="band dark" id="konum" data-n="Konum" style="padding-top:0">
+  <div class="wrap">
+    <div class="eb">Şehrin içinde</div>
+    <h2>Hayatın merkezinde, <em>her şeye dakikalar</em> içinde.</h2>
+    <p class="lead">Orhun Mahallesi, Etimesgut. Eskişehir Yolu bağlantısıyla üniversitelere, metroya, alışverişe ve Yaşamkent–İncek hattına kısa sürüş mesafesinde.</p>
+    <div class="mapgrid">
+      <div class="steps" id="steps"></div>
+      <div class="mapbox" id="mapbox"><div class="mfit" id="mfit"><img src="img/map.jpg" alt="Today Yaşamkent bölge haritası"><svg id="map" viewBox="0 0 900 895" aria-hidden="true"></svg></div></div>
+    </div>
+    <p class="swipe">Kaydırın →</p>
+    <p class="note">Harita tanıtım amaçlıdır, ölçeksizdir. Süreler araçla yaklaşık değerlerdir; trafik ve güzergâha göre değişir.</p>
+  </div>
+</section>
+
+<section class="band" id="yasam" data-n="Sosyal alanlar">
+  <div class="wrap">
+    <div class="eb">Evinizden daha fazlası</div>
+    <h2>Yaşam, <em>dört duvarın çok ötesinde.</em></h2>
+    <div class="amen">
+      <div class="ph big"><img src="img/am-gym.jpg" alt="Fitness salonu" loading="lazy"><div><h3>Fitness salonu</h3><p>Güne hareketle başlamak için donanımlı spor salonu.</p></div></div>
+      <div class="ph"><img src="img/am-sauna.jpg" alt="Sauna" loading="lazy"><div><h3>Sauna ve hamam</h3><p>Sporun ardından dinlenme.</p></div></div>
+      <div class="ph"><img src="img/am-basket.jpg" alt="Basketbol" loading="lazy" style="object-position:50% 30%"><div><h3>Basketbol sahası</h3></div></div>
+      <div class="ph" style="grid-column:span 2"><img src="img/am-football.jpg" alt="Mini futbol" loading="lazy"><div><h3>Mini futbol sahası</h3><p>Açık havada, sitenin içinde.</p></div></div>
+    </div>
+    <div class="mini" id="mini"></div>
+  </div>
+</section>
+
+<section class="park" id="peyzaj" data-n="Peyzaj">
+  <img src="img/park.jpg" alt="Yetişkin ağaçlarla peyzaj" loading="lazy">
+  <div class="wrap band">
+    <div class="eb" style="color:var(--or2)">Doğayla iç içe, hayatla dengede</div>
+    <div class="k"><div><b>500</b><span>yetişkin ağaç</span></div><div><b>30</b><span>farklı ağaç türü</span></div></div>
+    <p>Fidan değil, yetişkin ağaçlarla kurulan bir peyzaj. Mimariyle bütünleşen yeşil doku, günün her anında daha sakin ve ferah bir atmosfer sunuyor.</p>
+  </div>
+</section>
+
+<section class="band" id="ic-mekan" data-n="İç mekân">
+  <div class="wrap">
+    <div class="inl">
+      <div>
+        <div class="eb">Her metrekare hayata ayrıldı</div>
+        <h2>Alanı verimli kullanan, <em>konforlu iç mekânlar.</em></h2>
+        <p class="lead">Fonksiyonel planlama, modern tasarım çizgileriyle buluşuyor. Açık mutfaklı salon, gömme dolaplar, banyoda ayrılmış çamaşır alanı.</p>
+        <div class="tabs" id="itabs" role="group" aria-label="Oda"></div>
+      </div>
+      <div>
+        <div class="stage"><img id="istage" src="img/in-030.jpg" alt=""></div>
+        <div class="thumbs" id="ithumbs"></div>
+        <div class="ponly pint" id="pint"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="daire" data-n="Daire planları" style="padding-top:0">
+  <div class="wrap">
+    <div class="eb">Daire planları</div>
+    <h2>Her yaşama <em>uygun bir Today.</em></h2>
+    <div class="tabs" id="tabs" role="group" aria-label="Daire tipi"></div>
+    <div class="tpanel" id="tpanel"></div>
+  </div>
+  <div class="ponly" id="pplans"></div>
+  <div>
+  </div>
+</section>
+
+<section class="band" id="kimler" data-n="Kimler için" style="padding-top:0">
+  <div class="wrap">
+    <div class="eb">Kimler için</div>
+    <h2>Herkes için <em>doğru bir neden.</em></h2>
+    <div class="who">
+      <div class="wc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div><h3>Yatırımcı</h3><p>Üniversitelere birkaç dakika, kiralaması kolay, bakımı zahmetsiz 1+1'ler.</p><p class="k">Öğrenci ve genç kiracı talebinin ortasında bir daire.</p></div>
+      <div class="wc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div><h3>Öğrenci velisi</h3><p>Çankaya Üniversitesi'ne 3, Başkent Üniversitesi'ne 5 dakika. Okul yıllarında kira yerine kendi evi.</p><p class="k">Mezuniyette elinizde bir daire kalsın.</p></div>
+      <div class="wc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2M3 12h18"/></svg></div><h3>Genç profesyonel</h3><p>Eskişehir Yolu aksında, Koru Metro'ya 7 dakika. İlk ev için doğru ölçü, 24 aya yayılan ödeme.</p><p class="k">Şehre yakın, sitede yaşayan bir ilk ev.</p></div>
+      <div class="wc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 21c0-4 3-7 6-7s6 3 6 7M14 21c0-3 1.5-5 3-5s4 2 4 5"/></svg></div><h3>Aile</h3><p>Bahçeli ve teraslı 2+1 dubleksler; iki kata yayılan, açık alanı geniş, sınırlı sayıda daire.</p><p class="k">Kendinize ait bir bahçe ya da teras.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="fiyat" data-n="Fiyat">
+  <div class="wrap">
+    <div class="phead">
+      <div>
+        <div class="eb">Fiyat ve ödeme · 15 Kasım 2026 listesi</div>
+        <h2>Peşin ya da <em>%50 peşinat, 24 ay vade.</em></h2>
+        <p class="lead">12 ay vadede fiyat peşin fiyatın 250.000 ₺, 24 ay vadede 500.000 ₺ üzerindedir; her iki planda da toplamın yarısı peşinat, kalanı eşit aylık taksittir. Bir daireye dokunun, ödeme planı yukarıda görünsün.</p>
+      </div>
+      <div class="pbig" id="pbig"></div>
+    </div>
+    <div class="ctrl">
+      <div class="chips" id="chips" role="group" aria-label="Tip filtresi"></div>
+      <div class="plan" id="plan" role="group" aria-label="Ödeme planı"></div>
+    </div>
+    <div class="calc" id="calc"></div>
+    <div class="scroll"><table class="pt"><thead id="th"></thead><tbody id="tb"></tbody></table></div>
+    <p class="fine">Tutarlar TL'dir. Net/brüt m² ve B/T (balkon/teras) değerleri fiyat listesindeki gibidir; kesin alanlar sözleşme öncesi plan üzerinden teyit edilir. A8 (1+0) için fiyat firmadan teyit edilecektir. Son ödenecek taksitlerde vadeli ödemelerden doğabilecek küsurat farkları yansıtılabilir. Güncel fiyat, ödeme koşulları ve dairenin satış durumu mutlaka yetkili firmadan teyit edilmelidir.</p>
+  </div>
+</section>
+
+<section class="band" id="takvim" data-n="Takvim">
+  <div class="wrap">
+    <div class="eb">Proje takvimi</div>
+    <h2>Bugün satışta, <em>2028'in ilk çeyreğinde</em> anahtar.</h2>
+    <div class="tl" id="tl"></div>
+    <div class="tlab">
+      <div><b>Kasım 2026</b><span>Satışta; peşin, 12 ve 24 ay vadeli planlar.</span></div>
+      <div class="or"><b>2028 ilk çeyrek</b><span>Planlanan teslim tarihi.</span></div>
+      <div><b>Kasım 2028</b><span>24 ay vadeli planda son taksit.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="kunye" data-n="Künye">
+  <div class="wrap dev">
+    <div>
+      <div class="eb">Güvenle yükselen başarı</div>
+      <h2>HENAKS imzasıyla, <em>RE/MAX Vesta</em> güvencesiyle.</h2>
+      <p class="lead">HENAKS, modern yaşamın değişen ihtiyaçlarını mimari estetik ve işlevsellikle buluşturuyor. Today Yaşamkent, bu yaklaşımın Yeni Yaşamkent'teki yeni yansıması.</p>
+      <div class="wide"><img src="img/ext-street.jpg" alt="Today Yaşamkent cadde cephesi" loading="lazy"></div>
+    </div>
+    <dl class="dl">
+      <div><dt>Geliştirici</dt><dd>HENAKS</dd></div>
+      <div><dt>Satış ve pazarlama</dt><dd>RE/MAX Vesta</dd></div>
+      <div><dt>Adres</dt><dd>Yapracıkköyü, Orhun Mah. Etimesgut / Ankara</dd></div>
+      <div><dt>Ada / parsel</dt><dd>49999 ada, 3 parsel</dd></div>
+      <div><dt>Yapı</dt><dd>4 blok, zemin + 10 kat; 235 daire, 6 ticari ünite</dd></div>
+      <div><dt>İnşaat alanı</dt><dd>15.930 m²</dd></div>
+      <div><dt>Isıtma</dt><dd>Yerden ısıtma</dd></div>
+      <div><dt>Otopark</dt><dd>Her daireye açık otopark</dd></div>
+      <div><dt>Teslim</dt><dd>2028 ilk çeyrek (planlanan)</dd></div>
+      <div><dt>Web</dt><dd>todayyasamkent.com</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band contact" id="iletisim" data-n="İletişim">
+  <img src="img/ext-night2.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <div class="eb">İletişim</div>
+    <h2>Proje detayları ve güncel fiyat için bizimle görüşün.</h2>
+    <div class="cc" id="cc"></div>
+    <div class="pdfrow"><button type="button" class="pdfbtn" id="pdfbtn">PDF olarak kaydet</button><span>Sunumu bu iletişim bilgileriyle PDF olarak indirir.</span></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-label="Kat planı"><img id="lbimg" src="" alt="Kat planı, büyük"><button type="button" id="lbx" aria-label="Kapat">×</button></div>
+<footer class="foot"><span>Today Yaşamkent · HENAKS · RE/MAX Vesta</span><span>Görseller ve ifadeler tanıtım amaçlıdır; yüklenici firma değişiklik yapma hakkına sahiptir.</span></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const tl=n=>n.toLocaleString('tr-TR')+' ₺';
+const m2=n=>n.toLocaleString('tr-TR',{minimumFractionDigits:2})+' m²';
+const T={'11':'1+1','10':'1+0','21':'2+1','21t':'2+1 Teraslı','21dt':'2+1 Dubleks Teraslı','21dv':'2+1 Dubleks Bahçeli'};
+const raw=`C8 11 37 40 3 2790|C9 11 37 40 3 2790|C11 11 37 40 3 2790|C22 11 37 40 3 2790|C23 11 37 40 3 2840|D8 11 37 40 3 2790|D9 11 37 40 3 2790|D10 11 37 40 3 2790|D11 11 37 40 3 2790|D23 11 37 40 3 2940|D36 11 37 40 3 2890|D37 11 37 40 3 2990|D44 11 37 40 3 2990|D49 11 37 40 3 2990|D50 11 37 40 3 2990|D51 11 37 40 3 2990|D52 11 37 40 3 3090|D53 11 37 40 3 3190|D56 11 37 40 3 3240|D57 11 37 40 3 3090|D58 11 37 40 3 3090|D59 11 37 40 3 3090|D64 11 37 40 3 3340|D65 11 37 40 3 3190|D66 11 37 40 3 3190|D68 11 37 40 3 3290|D69 11 37 40 3 3390|D70 11 37 40 3 3340|D71 11 37 40 3 3390|D73 11 37 40 3 3290|D74 11 37 40 3 3290|D75 11 37 40 3 3290|D76 11 37 40 3 3440|D77 11 37 40 3 3490|D78 11 37 40 3 3540|D79 11 37 40 3 3390|D80 11 37 40 3 3390|A8 10 - 22 - 0|B3 21 43 48 F 4190|B4 21 43 48 F 4190|B5 21 43 48 F 4190|B6 21 43 48 F 4190|B10 21 43 48 F 4190|B11 21 43 48 F 4190|B12 21 43 48 F 4190|B13 21 43 48 F 4190|B14 21 43 48 F 4190|B17 21 43 48 F 4190|B18 21 43 48 F 4190|B21 21 43 48 F 4190|B24 21 43 48 F 4190|B25 21 43 48 F 4190|B26 21 43 48 F 4190|B27 21 43 48 F 4190|B28 21 43 48 F 4190|B33 21 43 48 F 4540|C10 21 43 48 F 4190|C12 21 43 48 F 4190|C13 21 43 48 F 4190|C14 21 43 48 F 4190|C17 21 43 48 F 4190|C18 21 43 48 F 4190|C19 21 43 48 F 4190|C20 21 43 48 F 4190|C21 21 43 48 F 4190|C25 21 43 48 F 4190|C26 21 43 48 F 4190|C30 21 43 48 F 4440|B31 21t 43 48 40 6600|C27 21t 43 48 40 6600|C31 21t 43 49 40 6850|B36 21t 43 48 95 8250|C34 21t 43 49 95 8250|B37 21dt 62 71 45 8750|B38 21dt 66 75 58 8000|C35 21dt 64 73 70 8750|C4 21dv 64 73 18 7750|C6 21dv 56 65 18 7750|C7 21dv 57 66 18 7750|D1 21dv 62 71 18 7750|D2 21dv 64 73 18 7750|D3 21dv 64 73 18 7750`;
+const U=raw.split('|').map(r=>{const[id,t,n,b,bt,p]=r.split(' ');return{id,t,net:n,brut:b,bt:bt==='F'?'Fransız':bt==='-'?'—':bt,p:+p*1000}});
+const plan=(p,m)=>{if(!p)return null;if(!m)return{tot:p,pe:p,ta:0};const tot=p+(m===12?250000:500000);return{tot,pe:tot/2,ta:Math.round(tot/2/m)}};
+
+/* nav */
+const secs=[...document.querySelectorAll('[data-n]')];
+$('#dots').innerHTML=secs.map(s=>`<a href="#${s.id}" aria-label="${s.dataset.n}"></a>`).join('');
+const dots=[...document.querySelectorAll('#dots a')];
+const nav=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const i=secs.indexOf(e.target);dots.forEach((d,j)=>d.classList.toggle('on',j===i));$('#pill').innerHTML=`<i>${String(i+1).padStart(2,'0')}</i>${e.target.dataset.n}`}},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>nav.observe(s));
+
+/* story */
+{const st=$('#story');let sp=[];window.renderStory=src=>{st.innerHTML=src.split(/(\*[^*]+\*|\s+)/).filter(Boolean).map(w=>/^\s+$/.test(w)?w:`<span class="${w[0]==='*'?'k':''}">${w.replace(/\*/g,'')}</span>`).join('');sp=[...st.querySelectorAll('span')];up()};
+const up=()=>{const r=st.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const k=Math.round(p*sp.length);sp.forEach((s,i)=>s.classList.toggle('w',i>=k))};
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('scroll',up,{passive:true});renderStory(st.dataset.src)}
+
+/* architecture gallery */
+const GAL=[['ext-street','Cadde cephesi','Zemin katta 6 ticari ünite'],['ext-aerial','Teraslı kat bahçeleri','Üst katlarda geniş teraslı daireler'],['ext-garden','Bahçe katı','Peyzajla çevrili zemin kat daireleri'],['ext-road','Bulvar cephesi','Eskişehir Yolu bağlantısında'],['ext-night2','Gece','Yeni Yaşamkent\'in yeni silueti']];
+$('#gal').innerHTML=GAL.map(([f,h,s])=>`<figure><img src="img/${f}.jpg" alt="${h}" loading="lazy"><figcaption><b>${h}</b><span>${s}</span></figcaption></figure>`).join('');
+const gal=$('#gal');const gstep=d=>{const w=gal.querySelector('figure').getBoundingClientRect().width+18;gal.scrollBy({left:d*w,behavior:'smooth'})};
+$('#gp').onclick=()=>gstep(-1);$('#gn').onclick=()=>gstep(1);
+
+/* map */
+const G=[
+ {h:'Eskişehir Yolu bağlantısı, proje konumu',d:'Orhun Mahallesi, Dumlupınar Bulvarı 103/4, Etimesgut. Ankara\'nın batı aksını taşıyan Eskişehir Yolu\'na hemen bağlanan, gelişen Yeni Yaşamkent bölgesinde.',img:1,p:[]},
+ {h:'Eğitim',p:[['Çankaya Üniversitesi',3,172],['Başkent Üniversitesi',5,-22],['ODTÜ',17,6]]},
+ {h:'Ulaşım',p:[['Otobüs durağı',3,62],['Koru Metro İstasyonu',7,24]]},
+ {h:'Alışveriş',p:[['Arcadium AVM',7,-8],['Gordion AVM',8,40]]},
+ {h:'Sağlık',p:[['Beytepe Devlet Hastanesi',13,22],['Bilkent Şehir Hastanesi',14,-4]]},
+ {h:'Komşu semtler',p:[['Yaşamkent',5,-48],['Alacaatlı',7,-82],['Dodurga',8,-112],['İncek',10,-62]]}];
+$('#steps').innerHTML=G.map((g,i)=>`<div class="step" data-i="${i}"><small>${i+1} / ${G.length}</small><h3>${g.h}</h3>${g.d?`<p style="color:var(--lmut)">${g.d}</p>`:''}${g.img?'<img src="img/map-pin.jpg" alt="Kırmızı konum işaretiyle Today Yaşamkent\'in yeri" loading="lazy">':''}${g.p.length?`<ul>${g.p.map(p=>`<li>${p[0]}<b>${p[1]} dk</b></li>`).join('')}</ul>`:''}</div>`).join('');
+let act=0;const ms=$('#map'),mb=$('#mapbox'),mf=$('#mfit');
+const MP=[{p:[[175,250]],road:1},{p:[[62,62],[843,437]]},{p:[[243,100],[661,340]]},{p:[[809,258],[570,476]]},{p:[[847,532],[807,745]]},{e:[[478,397,82],[478,482,72],[483,590,68],[502,730,52]]}];
+const mq=matchMedia('(max-width:820px)');const fit=()=>{const W=mb.clientWidth,H=mq.matches?1e5:mb.clientHeight;const w=Math.min(W,H*900/895);mf.style.width=w+'px';mf.style.height=w*895/900+'px'};
+const draw=()=>{const g=MP[act],o=[175,285];let s='';
+if(g.road)s+=`<path class="roadhl" d="M0 192 C 300 205, 600 212, 900 222"/>`;
+(g.p||[]).forEach(([x,y])=>{if(x!==175)s+=`<path class="link" d="M${o[0]} ${o[1]} Q ${(o[0]+x)/2} ${Math.min(o[1],y)-60} ${x} ${y}"/>`});
+(g.e||[]).forEach(([x,y])=>s+=`<path class="link" d="M${o[0]} ${o[1]} Q ${(o[0]+x)/2} ${Math.min(o[1],y)-40} ${x-40} ${y}"/>`);
+(g.p||[]).forEach(([x,y])=>{const r=x===175?44:30;s+=`<circle class="halo" cx="${x}" cy="${y}" r="${r}"/><circle class="ring" cx="${x}" cy="${y}" r="${r}"/><circle class="pulse" cx="${x}" cy="${y}" r="${r}"/>`});
+(g.e||[]).forEach(([x,y,rx])=>s+=`<ellipse class="halo" cx="${x}" cy="${y}" rx="${rx}" ry="26"/><ellipse class="ring" cx="${x}" cy="${y}" rx="${rx}" ry="26" style="fill:rgba(162,121,74,.12)"/>`);
+ms.innerHTML=s};
+const mro=new ResizeObserver(fit);mro.observe(mb);fit();draw();
+const stepsEl=[...document.querySelectorAll('.step')];
+let sob;const onI=es=>{for(const e of es)if(e.isIntersecting){act=+e.target.dataset.i;stepsEl.forEach(s=>s.classList.toggle('on',s===e.target));draw()}};
+const mkObs=()=>{sob&&sob.disconnect();sob=mq.matches?new IntersectionObserver(onI,{root:$('#steps'),threshold:.6}):new IntersectionObserver(onI,{rootMargin:'-55% 0px -44% 0px'});stepsEl.forEach(s=>sob.observe(s));fit()};
+mq.addEventListener('change',mkObs);mkObs();stepsEl[0].classList.add('on');
+
+/* small amenities */
+const ic={park:'<rect x="9" y="9" width="30" height="30" rx="6"/><path d="M19 33V15h7a5 5 0 0 1 0 10h-7"/>',heat:'<path d="M8 38H40M10 32H38"/><path d="M16 26c-3-4 3-6 0-10M24 26c-3-4 3-6 0-10M32 26c-3-4 3-6 0-10"/>',shop:'<path d="M8 18L12 9H36L40 18M8 18H40V39H8Z"/><path d="M20 39V28H28V39"/>'};
+$('#mini').innerHTML=[['park','Her daireye açık otopark','Her daire için ayrılmış açık otopark alanı.'],['heat','Yerden ısıtma','Radyatörsüz, eşit dağılan ısı.'],['shop','6 ticari ünite','Günlük ihtiyaçlar sitenin hemen altında.']].map(([k,h,p])=>`<div class="am"><svg viewBox="0 0 48 48" fill="none" stroke="#a2794a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg><div><h3>${h}</h3><p>${p}</p></div></div>`).join('');
+
+/* interiors */
+const IN=[['Salon',[['030','Salon ve açık mutfak'],['033','Oturma ve yemek alanı'],['028','Salondan yatak odasına bakış']]],['Mutfak ve çalışma',[['029','Yemek masası ve gömme dolaplar'],['031','Mutfak ve çalışma köşesi']]],['Yatak odası',[['032','Yatak odası'],['034','Makyaj masası ve yatak'],['035','Pencere önü ve TV ünitesi']]],['Banyo',[['037','Banyo'],['036','Çamaşır ve kurutma alanı']]]];
+let ir=0,ii=0;
+const rIn=()=>{$('#itabs').innerHTML=IN.map((r,i)=>`<button type="button" aria-pressed="${i===ir}" data-i="${i}">${r[0]}</button>`).join('');
+const set=IN[ir][1];const [f,a]=set[ii];const im=$('#istage');im.src=`img/in-${f}.jpg`;im.alt=a;
+$('#ithumbs').innerHTML=set.map(([f,a],i)=>`<button type="button" aria-pressed="${i===ii}" data-i="${i}" aria-label="${a}"><img src="img/in-${f}.jpg" alt=""></button>`).join('')};
+$('#itabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ir=+b.dataset.i;ii=0;rIn()}});
+$('#ithumbs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ii=+b.dataset.i;rIn()}});
+rIn();
+
+/* plans */
+const TY=[
+ {k:'11',h:'1+1',b:'C ve D blok',area:[37,40],v:[{n:'Plan',img:'039',r:[['Salon + mutfak',18.01],['Oda',10.36],['Banyo WC',3.70],['Balkon',2.43]]}],note:'Listede en çok daire bu tipte; yatırım ve ilk ev için en çok tercih edilen plan.'},
+ {k:'11t',h:'1+1 Teraslı',b:'D blok · sınırlı sayıda',v:[{n:'60–61 no.',img:'052',r:[['Salon + mutfak',19.90],['Oda',10.80],['Banyo WC',5.06],['Teras',28.75],['Balkon',2.43]]},{n:'81 no. (ofis planı)',img:'046',r:[['Ofis',18.01],['Toplantı odası',10.36],['Banyo WC',4.40],['Balkon',2.43],['Teras',60.00]]}],note:'İç mekânın konforunu açık havaya taşıyan teraslı daireler. 15 Kasım listesinde yer almıyor; fiyat ve satış durumu için bize ulaşın.'},
+ {k:'10',h:'1+0',b:'A blok',v:[{n:'Plan',img:'042',r:[['Salon + mutfak',16.50],['WC + banyo',2.90]]}],note:'Kompakt stüdyo daire. Fiyat firmadan teyit edilir.'},
+ {k:'21',h:'2+1',b:'B ve C blok',v:[{n:'Plan',img:'044',r:[['Salon + mutfak',22.75],['Oda',9.00],['Oda',11.85],['Banyo WC',4.70]]}],note:'İki yatak odalı, Fransız balkonlu kompakt plan.'},
+ {k:'21t',h:'2+1 Teraslı',b:'B ve C blok, 4. kat',v:[{n:'40 m² teras',img:'056',u:['B31','C27','C31'],r:[['Salon + mutfak',23.03],['Oda',12.30],['Oda',9.25],['Banyo WC',4.12],['Teras',40.00]]},{n:'95 m² teras',img:'050',u:['B36','C34'],r:[['Salon + mutfak',22.75],['Oda',10.45],['Oda',9.00],['Banyo WC',4.70],['Teras',95.00]]}],note:'Evin neredeyse iki katı büyüklüğünde açık alan. B31, C27, C31 (40 m²) ve B36, C34 (95 m²).'},
+ {k:'21dt',h:'2+1 Dubleks Teraslı',b:'B blok 6.–7. kat ve C blok',v:[{n:'Zemin kat planı',img:'054',r:[['sub','37 no. zemin kat'],['Salon + mutfak',32.67],['WC',2.94],['Teras',45.00],['sub','Üst kat'],['Oda',10.50],['Oda',12.04],['Banyo WC',3.95],['Hol',8.84]]},{n:'Üst kat planı',img:'048',r:[['sub','37 no. zemin kat'],['Salon + mutfak',32.67],['WC',2.94],['Teras',45.00],['sub','Üst kat'],['Oda',10.50],['Oda',12.04],['Banyo WC',3.95],['Hol',8.84]]}],note:'İki kata yayılan konfor, terasla tamamlanan özgürlük. B37, B38 ve C35. Tablo 37 no. daireyi gösterir; 38 no. dairede teras 58 m², zeminde ayrıca 4,55 m² balkon var.'},
+ {k:'21dv',h:'2+1 Dubleks Bahçeli',b:'C ve D blok, zemin kat · loft',v:[{n:'Zemin kat',img:'058',r:[['sub','Zemin kat'],['Salon + mutfak',33.39],['Banyo WC',3.61],['Veranda',17.50],['sub','Birinci kat'],['Oda',10.90],['Oda',12.20],['Banyo WC',5.10],['Hol',8.80]]},{n:'Birinci kat',img:'060',r:[['sub','Zemin kat'],['Salon + mutfak',33.39],['Banyo WC',3.61],['Veranda',17.50],['sub','Birinci kat'],['Oda',10.90],['Oda',12.20],['Banyo WC',5.10],['Hol',8.80]]}],note:'Kendinize ait bahçe ve verandayla zenginleşen bir yaşam. C4, C6, C7, D1, D2, D3.'}];
+let ty=0,tv=0;
+const rTy=()=>{$('#tabs').innerHTML=TY.map((t,i)=>`<button type="button" aria-pressed="${i===ty}" data-i="${i}">${t.h}</button>`).join('');
+const t=TY[ty],v=t.v[tv],us=U.filter(u=>u.t===t.k&&u.p&&(!v.u||v.u.includes(u.id)));
+const tot=v.r.filter(r=>r[0]!=='sub').reduce((a,r)=>a+r[1],0);
+const price=us.length?(()=>{const mn=Math.min(...us.map(u=>u.p));return`<p class="from">Peşin fiyatı<b>${tl(mn)}</b>'den başlayan · 24 ayda aylık ${tl(plan(mn,24).ta)}</p>`})():`<p class="from"><b style="font-size:24px">Fiyat için iletişime geçin</b></p>`;
+$('#tpanel').innerHTML=`<div><h3>${t.h}</h3><p class="blk">${t.b}</p><p style="margin-top:12px;color:var(--mut)">${t.note}</p>
+<table class="rooms"><tbody>${v.r.map(r=>r[0]==='sub'?`<tr class="sub"><td colspan="2">${r[1]}</td></tr>`:`<tr><td>${r[0]}</td><td>${m2(r[1])}</td></tr>`).join('')}${t.area?`<tr class="tot"><td>Net alan</td><td>${m2(t.area[0])}</td></tr><tr class="tot tot2"><td>Brüt alan</td><td>${m2(t.area[1])}</td></tr>`:`<tr class="tot"><td>Toplam (odalar + açık alan)</td><td>${m2(tot)}</td></tr>`}</tbody></table>${price}</div>
+<div>${t.v.length>1?`<div class="vars">${t.v.map((x,i)=>`<button type="button" aria-pressed="${i===tv}" data-v="${i}">${x.n}</button>`).join('')}</div>`:''}<div class="planimg"><button type="button" data-zoom="img/plan-${v.img}.jpg" aria-label="Planı büyüt"><img src="img/plan-${v.img}.jpg" alt="${t.h} kat planı, ${v.n}"><small>Büyütmek için plana dokunun</small></button></div></div>`};
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ty=+b.dataset.i;tv=0;rTy()}});
+$('#tpanel').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){tv=+b.dataset.v;rTy()}});
+rTy();
+
+
+/* danışmanlar: yeni danışman eklemek için bu listeye bir satır ekle, fotoğrafı img/danisman/ klasörüne koy */
+const DANISMANLAR={
+ 'leyla-alecakir':{ad:'Leyla Aleçakır',unvan:'Gayrimenkul Danışmanı',tel:'0 533 736 70 71',mail:'leyla.aleçakır@remaxvesta.com.tr',foto:'img/danisman/leyla-alecakir.jpg'},
+ 'nurgul-demirci':{ad:'Nurgül Demirci',unvan:'Yatırım Danışmanı',tel:'0532 653 46 04',mail:'nurgul.demirci@remaxvesta.com.tr',foto:''}
+};
+{
+const slug=decodeURIComponent(location.pathname).replace(/^\/yasamkent/i,'').replace(/^\/+|\/+$/g,'').toLowerCase();
+const d=DANISMANLAR[slug];
+const digits=t=>t.replace(/\D/g,'').replace(/^0/,'');
+const ofis='<div><small>Ofis</small><b>Kızılırmak Mah. Ufuk Üniversitesi Cad. No: 11A, İç Kapı No: 12</b><p>Çankaya / Ankara</p></div>';
+const mailCard=m=>`<div><small>E-posta</small><b id="mail" style="font-size:17px">${m.replace('@','@<wbr>')}</b><div class="bt"><a class="p" href="mailto:${m}?subject=Today%20Ya%C5%9Famkent">E-posta yaz</a><button type="button" data-copy="mail">Kopyala</button></div></div>`;
+const cc=$('#cc');
+if(d){
+ document.title='Today Yaşamkent · '+d.ad;
+ const n=digits(d.tel);
+ if(d.foto)cc.classList.add('wp');
+ cc.innerHTML=(d.foto?`<div class="person"><img src="${d.foto}" alt="${d.ad}"><div><small>${d.unvan}</small><b>${d.ad}</b><p>RE/MAX Vesta</p></div></div>`:`<div><small>${d.unvan}</small><b>${d.ad}</b><p>RE/MAX Vesta</p></div>`)
+ +`<div><small>Telefon / WhatsApp</small><b id="tel">${d.tel}</b><div class="bt"><a class="p" href="tel:+90${n}">Ara</a><a href="https://wa.me/90${n}">WhatsApp</a><button type="button" data-copy="tel">Kopyala</button></div></div>`
+ +mailCard(d.mail)+ofis;
+}else{
+ cc.innerHTML=`<div><small>Telefon</small><b id="tel">0312 503 95 95</b><p>RE/MAX Vesta</p><div class="bt"><a class="p" href="tel:+903125039595">Ara</a><button type="button" data-copy="tel">Kopyala</button></div></div>`+mailCard('info@remaxvesta.com.tr')+ofis;
+}
+$('#pdfbtn').addEventListener('click',()=>{document.querySelectorAll('img').forEach(i=>i.loading='eager');setTimeout(()=>window.print(),600)});
+}
+
+/* print-only blocks */
+{
+$('#pint').innerHTML=IN.flatMap(r=>r[1]).map(([f,a])=>`<img src="img/in-${f}.jpg" alt="${a}">`).join('');
+$('#pplans').innerHTML=TY.map(t=>{const v=t.v[0];const tot=v.r.filter(r=>r[0]!=='sub').reduce((a,r)=>a+r[1],0);
+const rows=v.r.map(r=>r[0]==='sub'?`<tr class="sub"><td colspan="2">${r[1]}</td></tr>`:`<tr><td>${r[0]}</td><td>${m2(r[1])}</td></tr>`).join('')+(t.area?`<tr class="tot"><td>Net alan</td><td>${m2(t.area[0])}</td></tr><tr class="tot tot2"><td>Brüt alan</td><td>${m2(t.area[1])}</td></tr>`:`<tr class="tot"><td>Toplam (odalar + açık alan)</td><td>${m2(tot)}</td></tr>`);
+const imgs=[...new Set(t.v.map(x=>x.img))].map(i=>`<img src="img/plan-${i}.jpg" alt="${t.h} kat planı">`).join('');
+return `<div class="pplan"><div><div class="eb">Daire planı</div><h3>${t.h}</h3><p class="blk">${t.b}</p><p style="margin-top:12px;color:var(--mut)">${t.note}</p><table class="rooms"><tbody>${rows}</tbody></table></div><div class="imgs">${imgs}</div></div>`}).join('');
+}
+/* price */
+const F=[['all','Tümü'],['11','1+1'],['21','2+1'],['21t','Teraslı'],['21d','Dubleks']];const P=[[0,'Peşin'],[12,'12 ay'],[24,'24 ay']];
+let f='all',m=24,sel='C8';
+const minP=Math.min(...U.filter(u=>u.p).map(u=>u.p));
+$('#pbig').innerHTML=`<small class="pl">Başlangıç</small>${(minP/1e6).toLocaleString('tr-TR',{minimumFractionDigits:2})} M<small> ₺</small>`;
+const rP=()=>{$('#chips').innerHTML=F.map(([k,n])=>`<button type="button" aria-pressed="${k===f}" data-f="${k}">${n}</button>`).join('');
+$('#plan').innerHTML=P.map(([k,n])=>`<button type="button" aria-pressed="${k===m}" data-m="${k}">${n}</button>`).join('');
+const rows=U.filter(u=>f==='all'||u.t===f||(f==='21d'&&u.t.startsWith('21d'))).sort((a,b)=>(a.p||9e9)-(b.p||9e9));
+$('#th').innerHTML=`<tr><th>Daire</th><th>Tip</th><th class="n">Net / brüt m²</th><th class="n">B/T</th>${m?`<th class="n">Toplam</th><th class="n">Peşinat</th><th class="n">Aylık taksit</th>`:`<th class="n">Peşin fiyat</th>`}</tr>`;
+$('#tb').innerHTML=rows.map(u=>{const q=plan(u.p,m);return`<tr data-id="${u.id}" class="${u.id===sel?'sel':''}"><td><b>${u.id}</b></td><td>${T[u.t]}</td><td class="n">${u.net} / ${u.brut}</td><td class="n">${u.bt}</td>${!q?`<td class="n" colspan="${m?3:1}">Firmadan teyit</td>`:m?`<td class="n">${tl(q.tot)}</td><td class="n">${tl(q.pe)}</td><td class="n"><b>${tl(q.ta)}</b></td>`:`<td class="n"><b>${tl(q.tot)}</b></td>`}</tr>`}).join('');
+const u=U.find(x=>x.id===sel),q=plan(u.p,m);
+$('#calc').innerHTML=`<div><small>Seçili daire</small><b>${u.id} · ${T[u.t]}</b></div>`+(q?(m?`<div><small>${m} ay vadeli toplam</small><b>${tl(q.tot)}</b></div><div><small>Peşinat (%50)</small><b>${tl(q.pe)}</b></div><div><small>${m} × aylık taksit</small><b style="color:var(--or2)">${tl(q.ta)}</b></div>`:`<div><small>Peşin fiyat</small><b style="color:var(--or2)">${tl(q.tot)}</b></div><div><small>24 ay seçeneğinde aylık</small><b>${tl(plan(u.p,24).ta)}</b></div>`):`<div><small>Fiyat</small><b>Firmadan teyit</b></div>`)};
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;rP()}});
+$('#plan').addEventListener('click',e=>{const b=e.target.closest('button');if(b){m=+b.dataset.m;rP()}});
+$('#tb').addEventListener('click',e=>{const r=e.target.closest('tr');if(r){sel=r.dataset.id;rP()}});
+rP();
+
+/* timeline */
+{const start=2026+10/12,end=2029,pos=v=>(v-start)/(end-start)*100;const M=[[2026+10.5/12,''],[2028+1.5/12,'or'],[2028+10.5/12,'']];
+$('#tl').innerHTML=`<div class="rail"><div class="fill" style="width:${pos(2028+1.5/12)}%"></div></div>${M.map(([v,c])=>`<div class="ms ${c}" style="left:${pos(v)}%"><i></i></div>`).join('')}<div class="yr"><span>Kas 2026</span><span>2027</span><span>2028</span><span>Ara 2028</span></div>`}
+
+/* lightbox */
+{const lb=$('#lb');document.addEventListener('click',e=>{const z=e.target.closest('[data-zoom]');if(z){$('#lbimg').src=z.dataset.zoom;lb.classList.add('on');$('#lbx').focus()}});const cl=()=>lb.classList.remove('on');$('#lbx').onclick=cl;lb.addEventListener('click',e=>{if(e.target===lb)cl()});addEventListener('keydown',e=>{if(e.key==='Escape')cl()})}
+/* i18n */
+{
+const EN={
+'Giriş':'Home','Proje':'Project','Mimari':'Architecture','Konum':'Location','Sosyal alanlar':'Amenities','Peyzaj':'Landscape','İç mekân':'Interiors','Daire planları':'Floor plans','Kimler için':"Who it's for",'Fiyat':'Prices','Takvim':'Timeline','Künye':'Fact sheet','İletişim':'Contact','Bilgi al':'Enquire',
+'Hayatın bugünü,':"Today's life,",'geleceğin değeri.':"tomorrow's value.",
+'Daireler':'Homes','Teslim':'Delivery','Orhun Mah. Dumlupınar Bulvarı 103/4 · Etimesgut':'Orhun Mah., Dumlupınar Bulvarı 103/4 · Etimesgut','1+0 · 1+1 · 2+1 · teraslı · dubleks':'1+0 · 1+1 · 2+1 · terrace · duplex','4 blok · 235 daire · 6 ticari ünite':'4 blocks · 235 homes · 6 retail units','2028 ilk çeyrek (planlanan)':'Q1 2028 (planned)',
+"Yaşam, Yaşamkent'te yeniden yorumlanıyor":'Living, reimagined in Yaşamkent',
+'blok, zemin + 10 kat':'blocks, ground + 10 floors','daire':'homes','ticari ünite':'retail units','inşaat alanı':'construction area','yetişkin ağaç, 30 tür':'mature trees, 30 species',
+'Her detayında':'In every detail,','yeni bir yaşam anlayışı.':'a new way of living.',
+'Cadde cephesi':'Street frontage','Zemin katta 6 ticari ünite':'6 retail units at street level','Teraslı kat bahçeleri':'Terrace gardens','Üst katlarda geniş teraslı daireler':'Generous terrace homes on the upper floors','Bahçe katı':'Garden level','Peyzajla çevrili zemin kat daireleri':'Ground-floor homes framed by greenery','Bulvar cephesi':'Boulevard frontage','Eskişehir Yolu bağlantısında':'Linked to Eskişehir Road','Gece':'By night',"Yeni Yaşamkent'in yeni silueti":"Yeni Yaşamkent's new skyline",
+'Şehrin içinde':'In the city','Hayatın merkezinde,':'At the heart of life,','her şeye dakikalar':'minutes from','içinde.':'everything.',
+'Orhun Mahallesi, Etimesgut. Eskişehir Yolu bağlantısıyla üniversitelere, metroya, alışverişe ve Yaşamkent–İncek hattına kısa sürüş mesafesinde.':'Orhun Mahallesi, Etimesgut. Via Eskişehir Road, a short drive to universities, the metro, shopping and the Yaşamkent–İncek corridor.',
+'Harita tanıtım amaçlıdır, ölçeksizdir. Süreler araçla yaklaşık değerlerdir; trafik ve güzergâha göre değişir.':'The map is illustrative and not to scale. Drive times are approximate and vary with traffic and route.',
+'Eskişehir Yolu bağlantısı, proje konumu':'Eskişehir Road link, project location',
+"Orhun Mahallesi, Dumlupınar Bulvarı 103/4, Etimesgut. Ankara'nın batı aksını taşıyan Eskişehir Yolu'na hemen bağlanan, gelişen Yeni Yaşamkent bölgesinde.":'Orhun Mahallesi, Dumlupınar Bulvarı 103/4, Etimesgut. In the growing Yeni Yaşamkent district, right off Eskişehir Road, the main artery of western Ankara.',
+'Eğitim':'Education','Ulaşım':'Transport','Alışveriş':'Shopping','Sağlık':'Health','Komşu semtler':'Neighbouring districts','Çankaya Üniversitesi':'Çankaya University','Başkent Üniversitesi':'Başkent University','ODTÜ':'METU (ODTÜ)','Otobüs durağı':'Bus stop','Koru Metro İstasyonu':'Koru Metro Station','Arcadium AVM':'Arcadium Mall','Gordion AVM':'Gordion Mall','Beytepe Devlet Hastanesi':'Beytepe State Hospital','Bilkent Şehir Hastanesi':'Bilkent City Hospital','Kaydırın →':'Swipe →',
+'Evinizden daha fazlası':'More than a home','Yaşam,':'Life,','dört duvarın çok ötesinde.':'far beyond four walls.','Fitness salonu':'Fitness centre','Güne hareketle başlamak için donanımlı spor salonu.':'A fully equipped gym to start the day moving.','Sauna ve hamam':'Sauna and hammam','Sporun ardından dinlenme.':'Unwind after a workout.','Basketbol sahası':'Basketball court','Mini futbol sahası':'Mini football pitch','Açık havada, sitenin içinde.':'Outdoors, inside the complex.',
+'Her daireye açık otopark':'Open parking for every home','Her daire için ayrılmış açık otopark alanı.':'A dedicated open-air parking space for each home.','Yerden ısıtma':'Underfloor heating','Radyatörsüz, eşit dağılan ısı.':'Even warmth, no radiators.','6 ticari ünite':'6 retail units','Günlük ihtiyaçlar sitenin hemen altında.':'Daily essentials right downstairs.',
+'Doğayla iç içe, hayatla dengede':'Close to nature, in balance with life','yetişkin ağaç':'mature trees','farklı ağaç türü':'tree species',
+'Fidan değil, yetişkin ağaçlarla kurulan bir peyzaj. Mimariyle bütünleşen yeşil doku, günün her anında daha sakin ve ferah bir atmosfer sunuyor.':'Not saplings, but mature trees. Greenery woven into the architecture creates a calmer, airier atmosphere at every hour of the day.',
+'Her metrekare hayata ayrıldı':'Every square metre put to living','Alanı verimli kullanan,':'Efficient,','konforlu iç mekânlar.':'comfortable interiors.',
+'Fonksiyonel planlama, modern tasarım çizgileriyle buluşuyor. Açık mutfaklı salon, gömme dolaplar, banyoda ayrılmış çamaşır alanı.':'Functional layouts meet modern design: open-plan living and kitchen, built-in wardrobes and a separate laundry area in the bathroom.',
+'Salon':'Living room','Mutfak ve çalışma':'Kitchen & study','Yatak odası':'Bedroom','Banyo':'Bathroom',
+'Her yaşama':'A Today','uygun bir Today.':'for every lifestyle.',
+'1+1 Teraslı':'1+1 with terrace','2+1 Teraslı':'2+1 with terrace','2+1 Dubleks Teraslı':'2+1 duplex with terrace','2+1 Dubleks Bahçeli':'2+1 duplex with garden',
+'C ve D blok':'Blocks C and D','D blok · sınırlı sayıda':'Block D · limited number','A blok':'Block A','B ve C blok':'Blocks B and C','B ve C blok, 4. kat':'Blocks B and C, 4th floor','B blok 6.–7. kat ve C blok':'Block B floors 6–7 and Block C','C ve D blok, zemin kat · loft':'Blocks C and D, ground floor · loft',
+'Listede en çok daire bu tipte; yatırım ve ilk ev için en çok tercih edilen plan.':'The most available type on the list; the top choice for investors and first-time buyers.',
+'İç mekânın konforunu açık havaya taşıyan teraslı daireler. 15 Kasım listesinde yer almıyor; fiyat ve satış durumu için bize ulaşın.':'Terrace homes that carry indoor comfort outside. Not on the 15 November list; contact us for price and availability.',
+'Kompakt stüdyo daire. Fiyat firmadan teyit edilir.':'A compact studio. Price to be confirmed by the developer.',
+'İki yatak odalı, Fransız balkonlu kompakt plan.':'A compact two-bedroom plan with a French balcony.',
+'Evin neredeyse iki katı büyüklüğünde açık alan. B31, C27, C31 (40 m²) ve B36, C34 (95 m²).':'Outdoor space up to twice the size of the home. B31, C27, C31 (40 m²) and B36, C34 (95 m²).',
+'İki kata yayılan konfor, terasla tamamlanan özgürlük. B37, B38 ve C35. Tablo 37 no. daireyi gösterir; 38 no. dairede teras 58 m², zeminde ayrıca 4,55 m² balkon var.':'Comfort over two floors, finished with a terrace. B37, B38 and C35. The table shows no. 37; no. 38 has a 58 m² terrace plus a 4.55 m² balcony on the lower floor.',
+'Kendinize ait bahçe ve verandayla zenginleşen bir yaşam. C4, C6, C7, D1, D2, D3.':'Life enriched by your own garden and veranda. C4, C6, C7, D1, D2, D3.',
+'Salon + mutfak':'Living + kitchen','Oda':'Bedroom','Banyo WC':'Bathroom','Balkon':'Balcony','Teras':'Terrace','Ofis':'Office','Toplantı odası':'Meeting room','WC + banyo':'WC + shower','Hol':'Hall','Veranda':'Veranda','37 no. zemin kat':'No. 37, lower floor','Üst kat':'Upper floor','Zemin kat':'Ground floor','Birinci kat':'First floor','Toplam (odalar + açık alan)':'Total (rooms + outdoor)','Net alan':'Net area','Brüt alan':'Gross area','Peşin fiyatı':'Cash price from','Fiyat için iletişime geçin':'Contact us for pricing',
+'60–61 no.':'No. 60–61','81 no. (ofis planı)':'No. 81 (office layout)','40 m² teras':'40 m² terrace','95 m² teras':'95 m² terrace','Zemin kat planı':'Lower floor plan','Üst kat planı':'Upper floor plan','Büyütmek için plana dokunun':'Tap the plan to enlarge',
+'Herkes için':'A good reason','doğru bir neden.':'for everyone.','Yatırımcı':'Investor','Öğrenci velisi':'Parents of students','Genç profesyonel':'Young professional','Aile':'Family',
+"Üniversitelere birkaç dakika, kiralaması kolay, bakımı zahmetsiz 1+1'ler.":'1+1 homes minutes from universities: easy to let, easy to maintain.','Öğrenci ve genç kiracı talebinin ortasında bir daire.':'A home right where student and young-renter demand is.',
+"Çankaya Üniversitesi'ne 3, Başkent Üniversitesi'ne 5 dakika. Okul yıllarında kira yerine kendi evi.":'3 minutes to Çankaya University, 5 to Başkent University. Your own home instead of rent during the study years.','Mezuniyette elinizde bir daire kalsın.':'Graduate with a home to keep.',
+"Eskişehir Yolu aksında, Koru Metro'ya 7 dakika. İlk ev için doğru ölçü, 24 aya yayılan ödeme.":'On the Eskişehir Road axis, 7 minutes to Koru Metro. The right size for a first home, paid over 24 months.','Şehre yakın, sitede yaşayan bir ilk ev.':'A first home close to the city, inside a full complex.',
+'Bahçeli ve teraslı 2+1 dubleksler; iki kata yayılan, açık alanı geniş, sınırlı sayıda daire.':'2+1 duplexes with gardens or terraces: two floors, generous outdoor space, limited numbers.','Kendinize ait bir bahçe ya da teras.':'A garden or terrace of your own.',
+'Fiyat ve ödeme · 15 Kasım 2026 listesi':'Prices & payment · 15 November 2026 list','Peşin ya da':'Pay cash, or','%50 peşinat, 24 ay vade.':'50% down over 24 months.',
+'12 ay vadede fiyat peşin fiyatın 250.000 ₺, 24 ay vadede 500.000 ₺ üzerindedir; her iki planda da toplamın yarısı peşinat, kalanı eşit aylık taksittir. Bir daireye dokunun, ödeme planı yukarıda görünsün.':'On the 12-month plan the price is ₺250,000 above the cash price, on the 24-month plan ₺500,000 above; on both, half the total is paid down and the rest in equal monthly instalments. Tap a unit to see its payment plan above.',
+'Başlangıç':'From','Tümü':'All','Teraslı':'Terrace','Dubleks':'Duplex','Peşin':'Cash','Daire':'Unit','Tip':'Type','Net / brüt m²':'Net / gross m²','Toplam':'Total','Peşinat':'Down payment','Aylık taksit':'Monthly','Peşin fiyat':'Cash price','Fransız':'French','Firmadan teyit':'To be confirmed','Seçili daire':'Selected unit','Peşinat (%50)':'Down payment (50%)','24 ay seçeneğinde aylık':'Monthly on the 24-month plan',
+"Tutarlar TL'dir. Net/brüt m² ve B/T (balkon/teras) değerleri fiyat listesindeki gibidir; kesin alanlar sözleşme öncesi plan üzerinden teyit edilir. A8 (1+0) için fiyat firmadan teyit edilecektir. Son ödenecek taksitlerde vadeli ödemelerden doğabilecek küsurat farkları yansıtılabilir. Güncel fiyat, ödeme koşulları ve dairenin satış durumu mutlaka yetkili firmadan teyit edilmelidir.":'Amounts in Turkish lira. Net/gross m² and B/T (balcony/terrace) figures are as on the price list; exact areas are confirmed on the plan before contract. The price of A8 (1+0) is to be confirmed by the developer. Rounding differences may be added to the final instalments. Current prices, payment terms and availability must be confirmed with the authorised company.',
+'Proje takvimi':'Project timeline','Bugün satışta,':'On sale today,',"2028'in ilk çeyreğinde":'keys in Q1','anahtar.':'2028.','Kasım 2026':'November 2026','Satışta; peşin, 12 ve 24 ay vadeli planlar.':'On sale: cash, 12- and 24-month plans.','2028 ilk çeyrek':'Q1 2028','Planlanan teslim tarihi.':'Planned delivery.','Kasım 2028':'November 2028','24 ay vadeli planda son taksit.':'Final instalment on the 24-month plan.','Kas 2026':'Nov 2026','Ara 2028':'Dec 2028',
+'Güvenle yükselen başarı':'Success built on trust','HENAKS imzasıyla,':'Developed by HENAKS,','güvencesiyle.':'at your side.',
+"HENAKS, modern yaşamın değişen ihtiyaçlarını mimari estetik ve işlevsellikle buluşturuyor. Today Yaşamkent, bu yaklaşımın Yeni Yaşamkent'teki yeni yansıması.":'HENAKS brings architectural style and function to the changing needs of modern life. Today Yaşamkent is the newest expression of that approach, in Yeni Yaşamkent.',
+'Geliştirici':'Developer','Satış ve pazarlama':'Sales & marketing','Adres':'Address','Ada / parsel':'Land registry','49999 ada, 3 parsel':'Block 49999, parcel 3','Yapı':'Buildings','4 blok, zemin + 10 kat; 235 daire, 6 ticari ünite':'4 blocks, ground + 10 floors; 235 homes, 6 retail units','İnşaat alanı':'Construction area','Isıtma':'Heating','Otopark':'Parking',
+'Proje detayları ve güncel fiyat için bizimle görüşün.':'Talk to us for project details and current prices.','Telefon':'Phone','Yatırım Danışmanı':'Investment Consultant','Gayrimenkul Danışmanı':'Real Estate Consultant','PDF olarak kaydet':'Save as PDF','Sunumu bu iletişim bilgileriyle PDF olarak indirir.':'Downloads the presentation as a PDF with these contact details.','Gayrimenkul danışmanı':'Real estate consultant','Telefon / WhatsApp':'Phone / WhatsApp','Ara':'Call','Kopyala':'Copy','E-posta':'Email','E-posta yaz':'Send email','Kopyalandı':'Copied','Kopyalanamadı':'Copy failed',
+'Görseller ve ifadeler tanıtım amaçlıdır; yüklenici firma değişiklik yapma hakkına sahiptir.':'Images and statements are for promotional purposes; the developer reserves the right to make changes.',
+'Bölümler':'Sections','Önceki görsel':'Previous image','Sonraki görsel':'Next image','Planı büyüt':'Enlarge plan','Kapat':'Close','Daire tipi':'Home type','Tip filtresi':'Type filter','Ödeme planı':'Payment plan','Oda':'Bedroom'
+};
+const RX=[[/^(\d+) dk$/,'$1 min'],[/^(\d+) ay$/,'$1 months'],[/^(\d+) ay vadeli toplam$/,'$1-month total'],[/^(\d+) × aylık taksit$/,'$1 × monthly'],[/^'den başlayan · 24 ayda aylık (.+)$/,' · $1/month over 24 months'],[/^([A-D]\d+) · (.+)$/,(m,a,b)=>a+' · '+(EN[b]||b)],[/^(.+) kat planı, (.+)$/,(m,a,b)=>(EN[a]||a)+' floor plan, '+(EN[b]||b)]];
+const STORY={tr:document.getElementById('story').dataset.src,en:"Today Yaşamkent rises in the growing fabric of Yeni Yaşamkent, at Dumlupınar Bulvarı *103/4*, Orhun Mahallesi, Etimesgut. With *4* blocks, *235* homes and its amenities, it is more than a housing project: a complete place to live, *3* minutes from Çankaya University."};
+const tx=s=>{if(EN[s]!=null)return EN[s];for(const[r,f]of RX)if(r.test(s))return s.replace(r,f);return null};
+let lang='tr';try{lang=localStorage.getItem('ty-lang')==='en'?'en':'tr'}catch(e){}
+const O=new WeakMap();
+const doText=n=>{if(n.parentElement&&n.parentElement.closest('#story,script,style'))return;
+ if(!O.has(n)){if(lang==='tr')return;O.set(n,n.nodeValue)}
+ const o=O.get(n);if(lang==='tr'){if(n.nodeValue!==o)n.nodeValue=o;return}
+ const core=o.trim();if(!core)return;const t=tx(core);if(t!=null){const v=o.replace(core,t);if(n.nodeValue!==v)n.nodeValue=v}};
+const doAttr=el=>{for(const a of['alt','aria-label']){if(!el.hasAttribute(a))continue;const k='o'+a;if(!el[k]){if(lang==='tr')continue;el[k]=el.getAttribute(a)}const o=el[k];el.setAttribute(a,lang==='tr'?o:(tx(o)??o))}};
+const walk=root=>{if(root.nodeType===3){doText(root);return}if(root.nodeType!==1)return;doAttr(root);const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())doText(n);root.querySelectorAll('[alt],[aria-label]').forEach(doAttr)};
+const mo=new MutationObserver(ms=>{for(const m of ms)m.addedNodes.forEach(walk)});
+const btn=document.getElementById('lang');
+window.setLang=l=>{lang=l;try{localStorage.setItem('ty-lang',l)}catch(e){}
+ document.documentElement.lang=l;btn.textContent=l==='tr'?'EN':'TR';btn.setAttribute('aria-label',l==='tr'?'Switch to English':'Türkçeye geç');
+ window.renderStory&&window.renderStory(STORY[l]);mo.disconnect();walk(document.body);mo.observe(document.body,{childList:true,subtree:true})};
+btn.addEventListener('click',()=>setLang(lang==='tr'?'en':'tr'));
+setLang(lang);
+}
+
+/* copy */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;const t=document.getElementById(b.dataset.copy).textContent;try{navigator.clipboard.writeText(t).then(()=>{b.textContent='Kopyalandı'},()=>{b.textContent='Kopyalanamadı'})}catch(err){b.textContent='Kopyalanamadı'}});
+}
+</script>
+</body>
+</html>
