@@ -1,3 +1,6 @@
 /                     /yasamkent/   302
 /yasamkent/:slug      /yasamkent/   200
 /yasamkent/:slug/     /yasamkent/   200
+/insova               /insova/      301
+/insova/:slug         /insova/      200
+/insova/:slug/        /insova/      200
