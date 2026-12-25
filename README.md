@@ -2,8 +2,8 @@
 
 Proje sunumları. Her proje kendi klasöründe, her danışman kendi linkinde.
 
-- `yasamkent/` → https://sunum.medyaren.com/yasamkent/
+- `public/yasamkent/` → https://sunum.medyaren.com/yasamkent/
   - Danışman linki: `https://sunum.medyaren.com/yasamkent/<ad-soyad>`
-  - Danışman eklemek: `yasamkent/index.html` içindeki `DANISMANLAR` listesine bir satır ekle, fotoğrafı `yasamkent/img/danisman/<ad-soyad>.jpg` olarak koy.
+  - Danışman eklemek: `public/yasamkent/index.html` içindeki `DANISMANLAR` listesine bir satır ekle, fotoğrafı `public/yasamkent/img/danisman/<ad-soyad>.jpg` olarak koy.
 
-Cloudflare Pages: build komutu yok, çıktı klasörü `/` (kök).
+Cloudflare Workers: build komutu yok; `npx wrangler deploy`, statik dosyalar `public/` klasöründe (wrangler.jsonc).
