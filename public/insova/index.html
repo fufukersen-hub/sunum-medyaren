@@ -591,6 +591,10 @@ section#giris{break-before:auto}
 <footer class="foot"><span>İnsova Port · İnşova A.Ş. · RE/MAX Vesta</span><span>Görseller ve ifadeler tanıtım amaçlıdır; yüklenici firma değişiklik yapma hakkına sahiptir.</span></footer>
 
 <script>
+/* <base> nedeniyle #bağlantılar danışman adresini düşürmesin: sayfa içinde kaydır */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const t=id?document.getElementById(id):null;e.preventDefault();if(t)t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});history.replaceState(null,'',location.pathname+location.search+(id?'#'+id:''))},true);
+</script>
+<script>
 {
 const $=s=>document.querySelector(s);
 const tl=n=>n.toLocaleString('tr-TR')+' ₺';
